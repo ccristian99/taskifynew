@@ -5,6 +5,7 @@ import { isAuthenticated } from "../services/userService.js";
 import { http } from "../api/http.js";
 
 import logo from "../assets/img/logo.png";
+import logoPI from "../assets/img/logoPI.jpg";
 
 import '../styles/login.css';
 import '../styles/dashboard.css';
@@ -22,6 +23,28 @@ const app = document.getElementById("app");
  */
 const viewURL = (name) => new URL(`../views/${name}.html`, import.meta.url);
 
+function applyLogos(root) {
+  root.querySelectorAll("img").forEach((img) => {
+    const src = img.getAttribute("src") || "";
+    if (src.includes("logoPI")) {
+      img.src = logoPI;
+      return;
+    }
+    if (
+      img.id === "registerLogo" ||
+      img.id === "loginLogo" ||
+      src.includes("logo")
+    ) {
+      img.src = logo;
+    }
+  });
+
+  root.querySelectorAll("source").forEach((source) => {
+    source.srcset = logo;
+    source.type = "image/png";
+  });
+}
+
 /**
  * Load an HTML fragment by view name and initialize its corresponding logic.
  * @async
@@ -37,27 +60,7 @@ async function loadView(name) {
   // html = html.replace('/src/assets/img/logoPI.jpg', logoPI);
 
   app.innerHTML = html;
-
-   if (name === "home") {
-    const imgEl = document.getElementById("registerLogo");
-    if (imgEl) imgEl.src = logo;
-  }
-
-  if (name === "login") {
-    const imgEl = document.getElementById("registerLogo");
-    if (imgEl) imgEl.src = logo;
-  }
-
-   if (name === "about") {
-    const imgEl = document.getElementById("registerLogo");
-    if (imgEl) imgEl.src = logo;
-  }
-
-
-  if (name === "register") {
-    const imgEl = document.getElementById("registerLogo");
-    if (imgEl) imgEl.src = logo;
-  }
+  applyLogos(app);
 
   if (name === "home") initHome();
   if (name === "login") initLogin();

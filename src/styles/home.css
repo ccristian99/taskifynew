@@ -202,7 +202,7 @@ body {
   gap: 15px; 
 }
 
-.btn-login {
+body.home-page .card a.btn.btn-login {
   background-color: #14401A;
   color: #E9F2DF;
   width: auto;
@@ -210,14 +210,23 @@ body {
   white-space: nowrap;
 }
 
-.btn-login:hover {
+body.home-page .card a.btn.btn-login:hover {
   background-color: #3D7340;
+  color: #E9F2DF;
   transform: translateY(-3px);
 }
 
-.btn-register {
+body.home-page .card a.btn.btn-register {
   width: auto;
   text-align: center;
+  background-color: #3D7340;
+  color: #E9F2DF;
+}
+
+body.home-page .card a.btn.btn-register:hover {
+  background-color: #26A62F;
+  color: #E9F2DF;
+  transform: translateY(-3px);
 }
 
 
