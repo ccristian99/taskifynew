@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taskify - Home</title>
+  <link rel="stylesheet" href="/src/styles/home.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar" role="banner">
+    <div class="logo">Taskify</div>
+    <nav role="navigation" aria-label="Main Navigation">
+      <a href="#/about" class="about-link">Sobre nosotros</a>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="home-container">
+    <div class="home-left">
+      <span class="home-badge">Aumenta tu productividad.</span>
+      <h1 class="home-title">Taskify</h1>
+      <p class="home-text">
+        Taskify es una aplicación web que ofrece al usuario una forma fácil y accesible de gestionar sus tareas mediante un sistema kanban.
+      </p>
+      <ul class="features-list">
+        <li>✅ Gestión facil de tareas</li>
+        <li>🚀 flujo de trabajo kanban</li>
+        <li>🔒 Seguro y confiable</li>
+      </ul>
+      
+    </div>
+    <div class="home-right" aria-hidden="false">
+    <div class="card">
+      
+      <div class="card-image-wrapper">
+        <picture>
+            <source srcset="/src/assets/img/logo.png" type="image/jpg">
+            <img src="/src/assets/img/logo.png" id="registerLogo" alt="Taskify Logo">
+        </picture>
+      </div>
+
+      <div class="card-buttons-column">
+        <a href="#/login" class="btn btn-secondary btn-login">Iniciar Sesión</a> 
+        <a href="#/register" class="btn btn-secondary btn-register">Registrarte</a>
+      </div>
+    </div>
+  </main>
+  
+</body>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <div class="logo-circle">
+        <img src="/src/assets/img/logoPI.jpg" alt="Taskify Logo" loading="lazy">
+      </div>
+      <h3>Taskify</h3>
+      <p>Organiza tus tareas de manera simple y eficaz.</p>
+    </div>
+    <div class="footer-sitemap">
+      <h4>Mapa del Sitio</h4>
+      <div class="sitemap-columns">
+        <ul>
+          <li><a href="#/" class="active">Inicio</a></li>
+          <li><a href="#/login">Iniciar Sesión</a></li>
+          <li><a href="#/dashboard">Tablero de control</a></li>
+          <li><a href="#/add-task">Añadir tareas</a></li>
+        </ul>
+        <ul>
+          <li><a href="#/edit-task">Editar tareas</a></li>
+          <li><a href="#/recover-password">Recuperar contraseña</a></li>
+          <li><a href="#/change-password">Cambiar contraseña</a></li>
+          <li><a href="#/register">Registrarte</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Taskify. Todos los derechos reservados.</p>
+  </div>
+</footer>
+</html>
