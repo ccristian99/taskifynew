@@ -7,13 +7,10 @@
     "api/index.js": {
       "includeFiles": "{server/**,supabase/**}",
       "maxDuration": 10
-    },
-    "api/[...path].js": {
-      "includeFiles": "{server/**,supabase/**}",
-      "maxDuration": 10
     }
   },
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/api/:path*", "destination": "/api" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
   ]
 }
